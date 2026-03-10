@@ -1,0 +1,11 @@
+# Скопируйте этот файл в configs/powerline_data.yaml и поправьте пути/классы.
+path: data
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: broken_insulator
+  1: corrosion
+  2: cracked_fitting
+  3: missing_component
